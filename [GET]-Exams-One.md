@@ -3,6 +3,7 @@
 Retrieves an exam with a list of all questions belonging to the specific exam.
 
 **Parameters**
+
 None.
 
 **Result**
