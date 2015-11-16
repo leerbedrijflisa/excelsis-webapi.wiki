@@ -8,7 +8,9 @@ None.
 
 **Result**
 ```
-{
-    "subject": "Applicatieontwikkeling"
-},
+[
+    {
+        "subject": "Applicatieontwikkeling"
+    },
+]
 ```
