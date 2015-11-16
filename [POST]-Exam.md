@@ -1,5 +1,5 @@
 
-`POST /exams`
+`POST /exams/`
 
 Creates a new exam.
 
