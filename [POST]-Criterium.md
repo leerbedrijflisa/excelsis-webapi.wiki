@@ -1,6 +1,6 @@
 `POST /criteria/{exam_ID}`
 
-Creates a new criteria.
+Creates a new criterium.
 
 **Parameters**
 ```
