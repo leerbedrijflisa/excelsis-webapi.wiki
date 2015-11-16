@@ -15,7 +15,7 @@ None.
         "cohort": "2015",
         "crebo": "9998745",
         "subject": "Nederlands"
-    }
+    },
     …
 ]
 ```
