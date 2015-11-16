@@ -3,6 +3,7 @@
 Retrieves a list of all assessments.
 
 **Parameters**
+
 none.
 
 **Result**

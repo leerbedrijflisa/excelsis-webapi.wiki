@@ -3,7 +3,8 @@
 Retrieves an assessment with a list of all observations belonging to the specific assessment.
 
 **Parameters**
-none.
+
+None.
 
 **Result**
 ```
