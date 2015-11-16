@@ -16,7 +16,6 @@ TBD.
     "subject": "Nederlands"
     "criterium": [
     {
-        "id": 1,
         "order": 1,
         "description": "De examen kandidaat leest niet voor.",
         "value": "voldoende"
