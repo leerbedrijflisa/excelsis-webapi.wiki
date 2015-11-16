@@ -1,4 +1,4 @@
-`POST /criteria/{exam_ID}`
+`POST /criteria/{exam_ID}/`
 
 Creates a new criterium.
 
