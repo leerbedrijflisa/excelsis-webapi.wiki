@@ -16,6 +16,6 @@ None.
         "crebo": "9998745",
         "subject": "Nederlands"
     }
-    ...
+    …
 ]
 ```
