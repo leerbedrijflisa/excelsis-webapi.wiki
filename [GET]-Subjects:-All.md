@@ -12,5 +12,6 @@ None.
     {
         "subject": "Applicatieontwikkeling"
     },
+    …
 ]
 ```
