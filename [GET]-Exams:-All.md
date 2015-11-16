@@ -8,11 +8,14 @@ None.
 
 **Result**
 ```
-{
-    "id": 1,
-    "name": "Spreken",
-    "cohort": "2015",
-    "crebo": "9998745",
-    "subject": "Nederlands"
-}
+[
+    {
+        "id": 1,
+        "name": "Spreken",
+        "cohort": "2015",
+        "crebo": "9998745",
+        "subject": "Nederlands"
+    }
+    ...
+]
 ```
