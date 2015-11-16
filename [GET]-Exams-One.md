@@ -15,12 +15,13 @@ TBD.
     "crebo": "9998745",
     "subject": "Nederlands"
     "criterium": [
-    {
-        "order": 1,
-        "description": "De examen kandidaat leest niet voor.",
-        "value": "voldoende"
-    },
-    …
+    	{
+    	    "order": 1,
+    	    "description": "De examen kandidaat leest niet voor.",
+    	    "value": "voldoende"
+		},
+		…
+	]
 }
 ```
 
