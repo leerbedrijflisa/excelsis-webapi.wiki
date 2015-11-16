@@ -16,8 +16,8 @@ Creates a new assessment.
 **Result**
 ```
 {
-    "studentname":"Arthur", //optional
-    "studentnumber":"99024308", //optional
+    "studentname":"Arthur",
+    "studentnumber":"99024308",
     "assessed":"2015-09-29T14:07:34Z",
     "assessors": [
         {
