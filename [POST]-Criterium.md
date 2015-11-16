@@ -6,7 +6,7 @@ Creates a new criterium.
 ```
 {
    "order":"1",
-   "description" : "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. ",
+   "description" : "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. ",
    "Value" : "onvoldoende"
 }
 ```
@@ -19,12 +19,13 @@ Creates a new criterium.
     "crebo": "9998745",
     "subject": "Nederlands"
     "criterium": [
-    {
-        "id": 1,
-        "order": 1,
-        "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. ",
-        "value": "voldoende"
-    },
-    …
+        {
+            "id": 1,
+            "order": 1,
+            "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+            "value": "onvoldoende"
+        },
+    	…
+    ]
 }
 ```

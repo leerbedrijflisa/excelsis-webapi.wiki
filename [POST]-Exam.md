@@ -20,10 +20,6 @@ Creates a new exam.
     "cohort": "2015",
     "crebo": "90093423",
     "subject": "Nederlands"
-    "criterium": [
-    { 
-        …       
-    },
-    …
+    "criterium": []
 }
 ```
