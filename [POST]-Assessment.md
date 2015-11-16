@@ -1,4 +1,4 @@
-`POST /assessment/{subject}/{name}/{cohort}`
+`POST /assessment/{subject}/{name}/{cohort}/`
 
 Creates a new assessment.
 
