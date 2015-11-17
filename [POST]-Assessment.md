@@ -37,8 +37,9 @@ Creates a new assessment.
             "result": "",
             "marks": "",
             "criterium": {
-                "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
                 "order": 1,
+                "title": "De student laat zien dat hij zich goed heeft voorbereid",
+                "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",                
                 "value": "goed"
             }
         },
