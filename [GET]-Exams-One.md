@@ -17,6 +17,7 @@ None.
     "criterium": [
     	{
     	    "order": 1,
+            "title": "De student laat zien dat hij zich goed heeft voorbereid",
     	    "description": "De examen kandidaat leest niet voor.",
     	    "value": "voldoende"
 		},
