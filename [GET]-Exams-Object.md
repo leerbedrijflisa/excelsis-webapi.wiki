@@ -1,4 +1,4 @@
-`GET /exams/{subject}/{name}/{cohort}/`
+`GET /exams/{subject}/{cohort}/{name}/`
 
 Retrieves an exam with a list of all questions belonging to the specific exam.
 
