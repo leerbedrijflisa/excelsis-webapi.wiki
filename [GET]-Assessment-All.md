@@ -1,4 +1,4 @@
-`POST /assessments/`
+`GET /assessments/`
 
 Retrieves a list of all assessments.
 
