@@ -2,6 +2,10 @@
 
 Retrieves a list of all exams.
 
+`GET /exams/{subject}/{cohort}`
+
+Retrieves a list of exams by subject and cohort.
+
 **Parameters**
 
 None.
