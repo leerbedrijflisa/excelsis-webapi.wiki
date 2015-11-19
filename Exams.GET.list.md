@@ -11,8 +11,9 @@ Exams GET list
 
 Response
 --------
+
 Field     					| Description
-----------------------------|------------
+----------------------------|-----------------------------------------------------------
 `id`						| The id of the exam.
 `name`						| The name of the exam.
 `cohort`					| The year the student taking the exam started there course.
