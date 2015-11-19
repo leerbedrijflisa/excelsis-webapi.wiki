@@ -36,8 +36,8 @@ Field     				| Description
 		"crebo": "",
 		"subject": "Nederlands"
 	},
-	"assessors": [
-	{
+	"assessors": 
+    [{
 		"userName": "joostronkesagerbeek"
 	}]
 }
