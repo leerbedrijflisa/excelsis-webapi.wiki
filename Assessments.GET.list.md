@@ -10,7 +10,7 @@ Response
 --------
 
 Field     				| Description
-------------------------|------------
+------------------------|---------------------------------------------------------------------
 `id`					| The id of the assessment.
 `studentName`     		| The name of the student where the assessment belongs to.
 `studentNumber` 		| The number of the student where the assessment belongs to.
