@@ -45,20 +45,21 @@ Field     									| Description
 	"assessors": 
     [{
 		"userName": "joostronkesagerbeek"
-	}],
-	"observations": 
-    [{
-		"id": 1,
-		"result": "",
-		"marks": "",
-		"criterion": 
-        {
-			"title": "De kandidaat moet voldoen aan:",
-			"description": "Beschrijving van de vraag",
-			"order": 1,
-			"value": "Goed"
+	}]
+	"observations": [
+    	{
+			"id": 1,
+			"result": "",
+			"marks": "",
+			"criterion": 
+        	{
+				"title": "De kandidaat moet voldoen aan:",
+				"description": "Beschrijving van de vraag",
+				"order": 1,
+				"value": "Goed"
+			}
 		}
-	},
+    ]
 }
 ```
 
