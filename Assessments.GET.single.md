@@ -30,7 +30,7 @@ Field     									| Description
 `observations.criterion.value`				| The value that the student is assessed on.
 
 ###Example
-```
+```JSON
 {
 	"id": 1,
 	"studentName": "Arthur",
