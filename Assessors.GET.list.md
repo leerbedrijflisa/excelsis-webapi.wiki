@@ -17,8 +17,7 @@ Field     					| Description
 	{
     	"id": 1,
     	"userName": "joostronkesagerbeek"
-	},
-    …
+	}
 ]
 ```
 
