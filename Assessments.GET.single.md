@@ -13,21 +13,21 @@ Field     									| Description
 `studentNumber` 							| The number of the student where the assessment belongs to.
 `assessed` 									| The date and time when the assessment was taken.
 `exam`										| This contains the data of the exam the assessment was based on.
-`exam - name`								| The name of the exam.
-`exam - cohort`								| The year the student taking the exam started there course.
-`exam - crebo`								| The number of the course the student is part of.
-`exam - subject`							| The name of the subject.
+`exam.name`									| The name of the exam.
+`exam.cohort`								| The year the student taking the exam started there course.
+`exam.crebo`								| The number of the course the student is part of.
+`exam.subject`								| The name of the subject.
 `assessors` 								| A list of all the assessors that where present during the assessment.
-`assessors - userName` 						| The username of the assessor that was present during the assessment.
+`assessors.userName` 						| The username of the assessor that was present during the assessment.
 `observations`								| A list of observations filled in by the assessor.
-`observations - id`							| The Id of the observation.
-`observations - result` 					| The answer the assessor has given to that question.
-`observations - marks`						| Assessors can set special marks to remember themselfs to check of revaluate that question later.
-`observations - criterion`					| 
-`observations - criterion - title`			| The title of the criterion.
-`observations - criterion - description`	| The discrtiption of the criterion.
-`observations - criterion - order`			| The way the criterion are ordered.
-`observations - criterion - value`			| The value that the student is assessed on.
+`observations.id`							| The Id of the observation.
+`observations.result` 						| The answer the assessor has given to that question.
+`observations.marks`						| Assessors can set special marks to remember themselfs to check of revaluate that question later.
+`observations.criterion`					| 
+`observations.criterion.title`				| The title of the criterion.
+`observations.criterion.description`		| The discrtiption of the criterion.
+`observations.criterion.order`				| The way the criterion are ordered.
+`observations.criterion.value`				| The value that the student is assessed on.
 
 ###Example
 ```
