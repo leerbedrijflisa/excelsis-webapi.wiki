@@ -2,16 +2,16 @@ Assessments GET list
 ====================
 
 `GET /assessments/`
-`GET /assessments/?assessor=assessorname`
-`GET /assessments/?studentnumber=000000`
-`GET /assessments/?assessor=assessorname&studentnumber=000000`
+`GET /assessments/?assessor={assessorname}`
+`GET /assessments/?studentnumber={000000}`
+`GET /assessments/?assessor={assessorname}&studentnumber={000000}`
 
 Response
 --------
 
 Field     				| Description
-------------------------|------------
-`id`					| The Id of the assessment.
+------------------------|---------------------------------------------------------------------
+`id`					| The id of the assessment.
 `studentName`     		| The name of the student where the assessment belongs to.
 `studentNumber` 		| The number of the student where the assessment belongs to.
 `assessed` 				| The date and time when the assessment was taken.
@@ -21,7 +21,7 @@ Field     				| Description
 `exam.crebo`			| The number of the course the student is part of.
 `exam.subject`			| The name of the subject.
 `assessors` 			| A list of all the assessors that where present during the assessment.
-`assessors - userName` 	| The username of the assessor that was present during the assessment.
+`assessors.userName` 	| The username of the assessor that was present during the assessment.
 
 ###Example
 ```
@@ -36,8 +36,8 @@ Field     				| Description
 		"crebo": "",
 		"subject": "Nederlands"
 	},
-	"assessors": [
-	{
+	"assessors": 
+    [{
 		"userName": "joostronkesagerbeek"
 	}]
 }
