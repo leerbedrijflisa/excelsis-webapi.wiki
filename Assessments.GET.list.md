@@ -1,4 +1,4 @@
-Assessments GET List
+Assessments GET list
 ====================
 
 `GET /assessments/`
