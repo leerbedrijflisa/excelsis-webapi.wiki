@@ -2,6 +2,9 @@ Assessments GET List
 ====================
 
 `GET /assessments/`
+`GET /assessments/?assessor=assessorname`
+`GET /assessments/?studentnumber=000000`
+`GET /assessments/?assessor=assessorname&studentnumber=000000`
 
 Response
 --------
