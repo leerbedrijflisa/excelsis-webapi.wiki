@@ -15,8 +15,7 @@ Field     					| Description
 [
 	{
     	"subject": "Nederlands"
-	},
-    …
+	}
 ]
 ```
 
