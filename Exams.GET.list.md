@@ -19,9 +19,9 @@ Field     					| Description
 `crebo`						| The number of the course the student is part of.
 `subject`					| The name of the subject.
 
-
 ###Example
-```
+
+```JSON
 {
     "id": 1,
     "name": "Spreken",

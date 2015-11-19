@@ -20,13 +20,14 @@ Field     					| Description
 
 
 ###Example
-```
+
+```JSON
 {
     "id": 1,
     "name": "Spreken",
     "cohort": "2015",
     "crebo": "9998745",
-    "subject": "Nederlands"
+    "subject": "Nederlands",
     "criteria": [
     	{
     	    "order": 1,
