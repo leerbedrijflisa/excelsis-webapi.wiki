@@ -1,49 +1,35 @@
-`POST /assessment/{subject}/{name}/{cohort}/`
+Assessments POST
+==========
 
-Creates a new assessment.
+`POST /assessment/{subject}/{cohort}/{name}/`
 
-**Parameters**
-```
+Request
+-------
+
+Field     			| Description															| ???	   | Allowed values
+--------------------|-------------------------------------------------------------------------------------------------
+`studentName` 		| The name of the student where the assessment belongs to.				| Optional | text
+`studentNumber` 	| The number of the student where the assessment belongs to.			| Optional | year
+`assessed`    		| The date and time when the assessment was taken.						| Required | text
+`assessors`   		| A list of all the assessors that where present during the assessment. | Required | `\d{5}`
+`assessors.username`| The username of the assessor that was present during the assessment.	| Required | text
+
+###Example
+
+```JSON
 {
-    "studentname":"Arthur", //optional
-    "studentnumber":"99024308", //optional
-    "assessed":"2015-09-29T14:07:34Z",
-    "assessors": [{
-          "username": "joostronkesagerbeek"
+    "studentName": "Arthur",
+    "studentNumber": "99024308",
+    "assessed": "2015-11-18T12:09:34Z",
+    "assessors": 
+    [{
+          "userName": "joostronkesagerbeek"
     }]
 }
 ```
-**Result**
-```
-{
-    "studentname":"Arthur",
-    "studentnumber":"99024308",
-    "assessed":"2015-09-29T14:07:34Z",
-    "assessors": [
-        {
-              "username": "joostronkesagerbeek"
-        },
-    	…
-    ],
-    "exams": {
-        "name": "Luisteren",
-        "cohort": "2015",
-        "crebo": "90093423",
-        "subject": "Engels"
-    },
-    "observations": [
-        {
-            "id": 8,
-            "result": "",
-            "marks": "",
-            "criterium": {
-                "order": 1,
-                "title": "De student laat zien dat hij zich goed heeft voorbereid",
-                "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",                
-                "value": "goed"
-            }
-        },
-        …
-	]
-}
-```
+
+Availability
+------------
+
+**Version**
+1.0.0 or higher
