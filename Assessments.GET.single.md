@@ -27,7 +27,7 @@ Field     									| Description
 `observations - criterion - title`			| The title of the criterion.
 `observations - criterion - description`	| The discrtiption of the criterion.
 `observations - criterion - order`			| The way the criterion are ordered.
-`observations - criterion - order`			| The value that the student is assessed on.
+`observations - criterion - value`			| The value that the student is assessed on.
 
 ###Example
 ```
