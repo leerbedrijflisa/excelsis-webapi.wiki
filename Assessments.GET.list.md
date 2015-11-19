@@ -24,7 +24,7 @@ Field     				| Description
 `assessors.userName` 	| The username of the assessor that was present during the assessment.
 
 ###Example
-```
+```JSON
 {
 	"id": 1,
 	"studentName": "Arthur",
