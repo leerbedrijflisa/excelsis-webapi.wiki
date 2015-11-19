@@ -16,10 +16,10 @@ Field     				| Description
 `studentNumber` 		| The number of the student where the assessment belongs to.
 `assessed` 				| The date and time when the assessment was taken.
 `exam`					| This contains the data of the exam the assessment was based on.
-`exam - name`			| The name of the exam.
-`exam - cohort`			| The year the student taking the exam started there course.
-`exam - crebo`			| The number of the course the student is part of.
-`exam - subject`		| The name of the subject.
+`exam.name`				| The name of the exam.
+`exam.cohort`			| The year the student taking the exam started there course.
+`exam.crebo`			| The number of the course the student is part of.
+`exam.subject`			| The name of the subject.
 `assessors` 			| A list of all the assessors that where present during the assessment.
 `assessors - userName` 	| The username of the assessor that was present during the assessment.
 
