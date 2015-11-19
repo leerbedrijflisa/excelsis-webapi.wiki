@@ -52,8 +52,7 @@ Field     									| Description
 			"id": 1,
 			"result": "",
 			"marks": "",
-			"criterion": 
-        	{
+			"criterion": {
 				"title": "De kandidaat moet voldoen aan:",
 				"description": "Beschrijving van de vraag",
 				"order": 1,
