@@ -1,0 +1,32 @@
+Criteria POST
+=============
+
+`POST /criteria/{exam_id}`
+
+Request
+-------
+
+Field     		| Description								 |???	  |	Allowed values
+----------------|------------------------------------------------------------
+`order`   		| The way the criterion are ordered.		 |Required|	number
+`title`   		| The title of the criterion.				 |Required|	text
+`description`   | The discrtiption of the criterion.		 |Required|	text
+`value`   		| The value that the student is assessed on. |Required| text
+
+###Example
+
+```JSON
+{
+   "order": 1,
+   "title": "De student laat zien dat hij zich goed heeft voorbereid",
+   "description": "De examen kandidaat leest niet voor.",
+   "value": "voldoende"
+}
+```
+
+Availability
+------------
+
+**Version**
+1.0.0 or higher
+
