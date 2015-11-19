@@ -7,7 +7,7 @@ Request
 -------
 
 Field     | Description|???|Allowed values
-----------|----------------
+----------|------------|---|--------------
 `subject` | The name of the subject this exam belongs to.|Required|text
 `cohort`  | The year the students that need to take exam started their course.|Required|year
 `name`    | The name of the exam.|Required|text
