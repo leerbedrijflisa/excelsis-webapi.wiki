@@ -11,7 +11,7 @@ Response
 
 Field     				| Description
 ------------------------|------------
-`id`					| The Id of the assessment.
+`id`					| The id of the assessment.
 `studentName`     		| The name of the student where the assessment belongs to.
 `studentNumber` 		| The number of the student where the assessment belongs to.
 `assessed` 				| The date and time when the assessment was taken.
