@@ -21,7 +21,7 @@ Field     				| Description
 `exam.crebo`			| The number of the course the student is part of.
 `exam.subject`			| The name of the subject.
 `assessors` 			| A list of all the assessors that where present during the assessment.
-`assessors - userName` 	| The username of the assessor that was present during the assessment.
+`assessors.userName` 	| The username of the assessor that was present during the assessment.
 
 ###Example
 ```
