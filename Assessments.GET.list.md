@@ -12,8 +12,8 @@ Response
 Field     				| Description
 ------------------------|------------
 `id`					| The Id of the assessment.
-`studentname`     		| The name of the student where the assessment belongs to.
-`studentnumber` 		| The number of the student where the assessment belongs to.
+`studentName`     		| The name of the student where the assessment belongs to.
+`studentNumber` 		| The number of the student where the assessment belongs to.
 `assessed` 				| The date and time when the assessment was taken.
 `exam`					| This contains the data of the exam the assessment was based on.
 `exam - name`			| The name of the exam.
@@ -21,7 +21,7 @@ Field     				| Description
 `exam - crebo`			| The number of the course the student is part of.
 `exam - subject`		| The name of the subject.
 `assessors` 			| A list of all the assessors that where present during the assessment.
-`assessors - username` 	| The username of the assessor that was present during the assessment.
+`assessors - userName` 	| The username of the assessor that was present during the assessment.
 
 ###Example
 ```
