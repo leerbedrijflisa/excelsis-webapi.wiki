@@ -21,10 +21,11 @@ Field     			| Description															| ???	   | Allowed values
     "studentName": "Arthur",
     "studentNumber": "99024308",
     "assessed": "2015-11-18T12:09:34Z",
-    "assessors": 
-    [{
-          "userName": "joostronkesagerbeek"
-    }]
+    "assessors": [
+    	{
+         	"userName": "joostronkesagerbeek"
+    	}
+    ]
 }
 ```
 
