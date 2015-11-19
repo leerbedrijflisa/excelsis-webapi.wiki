@@ -39,10 +39,11 @@ Field     				| Description
 		"crebo": "",
 		"subject": "Nederlands"
 	},
-	"assessors": 
-    [{
-		"userName": "joostronkesagerbeek"
-	}]
+	"assessors": [
+    	{
+			"userName": "joostronkesagerbeek"
+		}
+    ]
 }
 ```
 
