@@ -31,3 +31,9 @@ Field     					| Description
 }
 ```
 
+Availability
+------------
+
+**Version**
+1.0.0 or higher
+
