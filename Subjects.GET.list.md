@@ -1,10 +1,11 @@
 Subjects GET list
-==============
+=================
 
 `GET /subjects/`
 
 Response
 --------
+
 Field     					| Description
 ----------------------------|------------
 `subject`					| The name of the subject.
