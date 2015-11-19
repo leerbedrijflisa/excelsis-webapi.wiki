@@ -1,42 +1,41 @@
+Assessments GET List
+====================
+
 `GET /assessments/`
 
-Retrieves a list of all assessments.
+Response
+--------
 
-**Parameters**
+Field     				| Description
+------------------------|------------
+`id`					| The Id of the assessment.
+`studentname`     		| The name of the student where the assessment belongs to.
+`studentnumber` 		| The number of the student where the assessment belongs to.
+`assessed` 				| The date and time when the assessment was taken.
+`exam`					| This contains the data of the exam the assessment was based on.
+`exam - name`			| The name of the exam.
+`exam - cohort`			| The year the student taking the exam started there course.
+`exam - crebo`			| The number of the course the student is part of.
+`exam - subject`		| The name of the subject.
+`assessors` 			| A list of all the assessors that where present during the assessment.
+`assessors - username` 	| The username of the assessor that was present during the assessment.
 
-none.
-
-**Result**
+###Example
 ```
 {
-    "studentname":"Arthur",
-    "studentnumber":"99024308",
-    "assessed":"2015-09-29T14:07:34Z",
-    "assessors": [
-        {
-              "username": "joostronkesagerbeek"
-        },
-    	…
-    ],
-    "exams": {
-        "name": "Luisteren",
-        "cohort": "2015",
-        "crebo": "90093423",
-        "subject": "Engels"
-    },
-    "observations": [
-        {
-            "id": 8,
-            "result": "",
-            "marks": "",
-            "criterium": {
-                "order": 1,
-                "title": "De student laat zien dat hij zich goed voorbereid heeft.",
-                "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
-                "value": "goed"
-            }
-        },
-        …
-	]
+	"id": 1,
+	"studentName": "Arthur",
+	"studentNumber": "99024308",
+	"assessed": "2015-11-18T12:09:34",
+	"exam": {
+		"name": "Spreken",
+		"cohort": "2015",
+		"crebo": "",
+		"subject": "Nederlands"
+	},
+	"assessors": [
+	{
+		"userName": "joostronkesagerbeek"
+	}]
 }
 ```
