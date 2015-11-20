@@ -10,7 +10,7 @@ Field     		| Description								 |???	  |	Allowed values
 ----------------|--------------------------------------------|--------|---------------
 `order`   		| The way the criterion are ordered.		 |Required|	number
 `title`   		| The title of the criterion.				 |Required|	text
-`description`   | The discrtiption of the criterion.		 |Required|	text
+`description`   | The description of the criterion.		 	 |Required|	text
 `value`   		| The value that the student is assessed on. |Required| text
 
 ###Example
