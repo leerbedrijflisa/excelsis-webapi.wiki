@@ -6,12 +6,12 @@ Exams POST
 Request
 -------
 
-Field     | Description|???|Allowed values
-----------|------------|---|--------------
-`subject` | The name of the subject this exam belongs to.|Required|text
-`cohort`  | The year the students that need to take exam started their course.|Required|year
-`name`    | The name of the exam.|Required|text
-`crebo`   | The unique number assigned to the course the exam belongs to. | Required|`\d{5}`
+Field     | Description															| ??? 	   | Allowed values
+----------|---------------------------------------------------------------------|----------|--------------
+`subject` | The name of the subject this exam belongs to.						| Required | text
+`cohort`  | The year the students that need to take exam started their course.	| Required | year
+`name`    | The name of the exam.												| Required | text
+`crebo`   | The unique number assigned to the course the exam belongs to. 		| Optional |`\d{5}`
 
 ###Example
 
