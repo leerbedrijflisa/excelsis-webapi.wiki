@@ -1,7 +1,7 @@
 Assessments POST
 ================
 
-`POST /assessment/{subject}/{cohort}/{name}/`
+`POST /assessments/{subject}/{cohort}/{name}/`
 
 Request
 -------
