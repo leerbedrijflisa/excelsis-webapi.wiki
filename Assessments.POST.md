@@ -8,7 +8,7 @@ Request
 
 Field     			| Description															| ???	   | Allowed values
 --------------------|-----------------------------------------------------------------------|----------|--------------
-`studentName` 		| The name of the student where the assessment belongs to.				| Optional | text
+`studentName` 		| The name of the student the assessment belongs to.					| Optional | text
 `studentNumber` 	| The number of the student where the assessment belongs to.			| Optional | year
 `assessed`    		| The date and time when the assessment was taken.						| Required | text
 `assessors`   		| A list of all the assessors that where present during the assessment. | Required | `\d{5}`
