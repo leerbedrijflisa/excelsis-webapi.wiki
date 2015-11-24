@@ -8,14 +8,14 @@ Response
 
 Field     					| Description
 ----------------------------|------------
-`subject`					| The name of the subject.
+`Name`						| The name of the subject.
 
 ###Example
 
 ```JSON
 [
 	{
-    	"subject": "Nederlands"
+    	"name": "Nederlands"
 	}
 ]
 ```
@@ -25,5 +25,5 @@ Availability
 
 **Version**
 
-1.0.0 or higher
+1.0.0-Alpha-1 or higher
 
