@@ -21,11 +21,7 @@ Field     			| Description															| ???	   | Allowed values
     "studentName": "Arthur",
     "studentNumber": "99024308",
     "assessed": "2015-11-18T12:09:34Z",
-    "assessors": [
-    	{
-         	"userName": "joostronkesagerbeek"
-    	}
-    ]
+    "assessors": ["joostronkesagerbeek"]
 }
 ```
 
@@ -34,4 +30,4 @@ Availability
 
 **Version**
 
-1.0.0 or higher
+1.0.0-alpha-2 or higher
