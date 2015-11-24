@@ -15,8 +15,9 @@ Response
 Field     				| Description
 ------------------------|---------------------------------------------------------------------
 `id`					| The id of the assessment.
-`studentName`     		| The name of the student where the assessment belongs to.
-`studentNumber` 		| The number of the student where the assessment belongs to.
+`student`				| This contains the data of the student.
+`student.name`     		| The name of the student where the assessment belongs to.
+`student.number` 		| The number of the student where the assessment belongs to.
 `assessed` 				| The date and time when the assessment was taken.
 `exam`					| This contains the data of the exam the assessment was based on.
 `exam.name`				| The name of the exam.
@@ -30,8 +31,10 @@ Field     				| Description
 ```JSON
 {
 	"id": 1,
-	"studentName": "Arthur",
-	"studentNumber": "99024308",
+    "student":{
+		"name": "Arthur",
+		"number": "99024308"
+    },
 	"assessed": "2015-11-18T12:09:34",
 	"exam": {
 		"name": "Spreken",
@@ -52,4 +55,4 @@ Availability
 
 **Version**
 
-1.0.0 or higher
+1.0.0-alpha-2 or higher
