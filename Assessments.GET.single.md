@@ -25,7 +25,7 @@ Field     									| Description
 `observations.marks`						| Assessors can set special marks to remember themselfs to check of revaluate that question later.
 `observations.criterion`					| 
 `observations.criterion.title`				| The title of the criterion.
-`observations.criterion.description`		| The discrtiption of the criterion.
+`observations.criterion.description`		| The description of the criterion.
 `observations.criterion.order`				| The way the criterion are ordered.
 `observations.criterion.value`				| The value that the student is assessed on.
 
