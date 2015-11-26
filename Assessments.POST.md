@@ -12,7 +12,7 @@ Field     			| Description															| ???	   | Allowed values
 `student.name` 		| The name of the student the assessment belongs to.					| Optional | text
 `student.number` 	| The number of the student where the assessment belongs to.			| Optional | year
 `assessed`    		| The date and time when the assessment was taken.						| Required | text
-`assessors`   		| A list of all the assessors that where present during the assessment. | Required | `\d{5}`
+`assessors`   		| A list of all the assessors that where present during the assessment. | Required | A five digit number
 `assessors.username`| The username of the assessor that was present during the assessment.	| Required | text
 
 ###Example
