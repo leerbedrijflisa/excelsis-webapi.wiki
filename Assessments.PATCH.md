@@ -1,7 +1,7 @@
 Assessments PATCH
 =================
 
-`PATCH /assessments/{assessment}`
+`PATCH /assessments/{id}`
 
 Request
 -------
