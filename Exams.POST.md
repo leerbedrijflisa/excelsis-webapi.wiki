@@ -20,7 +20,7 @@ Field     | Description															| ??? 	   | Allowed values
   "subject": "Software development",
   "cohort": "2012",
   "name": "Designing an application",
-  "crebo": "9998745"
+  "crebo": "99987"
 }
 ```
 
