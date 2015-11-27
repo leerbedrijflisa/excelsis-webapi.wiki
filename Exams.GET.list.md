@@ -3,11 +3,29 @@ Exams GET list
 
 `GET /exams/`
 
-`GET /exams/?assessor={assessorname}`
 
-`GET /exams/{subject}/{cohort}/`
 
-`GET /exams/{subject}/{cohort}/?assessor={assessorname}`
+Parameters
+----------
+
+#####Path
+
+Parameter 		| Description
+----------------|------------
+`exam_subject`	| This filters the exams on subject.
+`exam_cohort`	| This filters the exams on cohort.
+
+`GET /exams/{exam_subject}/{exam_cohort}/`
+
+#####Query
+
+Parameter 		| Description	| Value
+----------------|---------------|-----------
+`assessor`		| This orders the exams on the last 10 made assessments the past year by the assessor | assessor username
+
+`?assessor={assessor_username}`
+
+
 
 Response
 --------

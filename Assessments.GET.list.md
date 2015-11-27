@@ -3,11 +3,17 @@ Assessments GET list
 
 `GET /assessments/`
 
-`GET /assessments/?assessor={assessorname}`
+Parameters
+----------
 
-`GET /assessments/?studentnumber={000000}`
+#####Query
 
-`GET /assessments/?assessor={assessorname}&studentnumber={000000}`
+Parameter 		| Description	| Value 	| Combinable with
+----------------|---------------|-----------|---------------
+`assessor`		| This filters the assessments which are assessed by the given assessor | assessor username | `studentnumber`
+`studentnumber`	| This filters the assessments which are made for the given student		| student number	| `asssessor`
+
+`?assessor={assessor_username}&studentnumber={student_number}`
 
 Response
 --------

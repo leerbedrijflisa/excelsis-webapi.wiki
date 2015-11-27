@@ -1,7 +1,16 @@
 Assessments GET single
 ======================
 
-`GET /assessments/{id}`
+`GET /assessments/{assessment_id}`
+
+Parameters
+----------
+
+#####Path
+
+Parameter 			| Description
+--------------------|------------
+`{assessment_id}`	| The id of the assessment.
 
 Response
 --------

@@ -1,7 +1,19 @@
 Exams GET single
 ================
 
-`GET /exams/{subject}/{cohort}/{name}/`
+`GET /exams/{exam_subject}/{exam_cohort}/{exam_name}/`
+
+Parameters
+----------
+
+#####Path
+
+Parameter 		| Description
+----------------|------------
+`exam_subject`	| The name of the subject of the exam.
+`exam_cohort`	| The year the student taking the exam started there course of the exam.
+`exam_name`		| The name of the exam.
+
 
 Response
 --------

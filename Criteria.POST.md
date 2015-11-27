@@ -3,6 +3,15 @@ Criteria POST
 
 `POST /criteria/{exam_id}`
 
+parameters
+---------------
+
+#####Path
+
+Parameter 			| Description
+--------------------|------------
+`{exam_id}`			| The Id of the exam.
+
 Request
 -------
 
