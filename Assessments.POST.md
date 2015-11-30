@@ -19,7 +19,7 @@ Request
 
 Field     			| Description															| ???	   | Allowed values
 --------------------|-----------------------------------------------------------------------|----------|---------------
-`student`			| This contains the data of the student.								| Optional 
+`student`			| This contains the data of the student.								| Optional
 `student.name` 		| The name of the student the assessment belongs to.					| Optional | text
 `student.number` 	| The number of the student where the assessment belongs to.			| Optional | A eight digit number
 `assessed`    		| The date and time when the assessment was taken.						| Required | UTC time (zulu)
