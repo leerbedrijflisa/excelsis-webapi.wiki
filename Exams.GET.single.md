@@ -55,6 +55,7 @@ Field     							| Description
                     "description": "De examen kandidaat leest niet voor.",
                     "value": "voldoende"
                 }
+            ]
 		}
     ]
 }
