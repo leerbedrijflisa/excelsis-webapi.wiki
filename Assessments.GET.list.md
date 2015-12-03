@@ -13,7 +13,7 @@ Parameter 		| Description	| Value 	| Combinable with
 `assessor`		| This filters the assessments which are assessed by the given assessor | assessor username | `studentnumber`
 `studentnumber`	| This filters the assessments which are made for the given student		| student number	| `asssessor`
 
-`?assessor={assessor_username}&studentnumber={student_number}`
+`?assessor={assessor}&studentnumber={studentnumber}`
 
 Response
 --------

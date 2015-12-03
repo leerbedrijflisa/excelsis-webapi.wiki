@@ -1,7 +1,7 @@
 Exams GET single
 ================
 
-`GET /exams/{exam_subject}/{exam_cohort}/{exam_name}/`
+`GET /exams/{subject}/{cohort}/{name}/`
 
 Parameters
 ----------
@@ -10,9 +10,9 @@ Parameters
 
 Parameter 		| Description
 ----------------|------------
-`exam_subject`	| The name of the subject of the exam.
-`exam_cohort`	| The year the student taking the exam started there course of the exam.
-`exam_name`		| The name of the exam.
+`subject`	| The name of the subject of the exam.
+`cohort`	| The year the student taking the exam started there course of the exam.
+`name`		| The name of the exam.
 
 
 Response
@@ -32,7 +32,7 @@ Field     							| Description
 `categories.criteria.order`			| The way the criterion are ordered.
 `categories.criteria.title`			| The title of the criterion.
 `categories.criteria.description`	| The discrtiption of the criterion.
-`categories.criteria.value`			| The value that the student is assessed on.
+`categories.criteria.weight`		| The value that the student is assessed on.
 
 
 ###Example
@@ -53,7 +53,7 @@ Field     							| Description
                     "order": 1,
                     "title": "De student laat zien dat hij zich goed heeft									  voorbereid",
                     "description": "De examen kandidaat leest niet voor.",
-                    "value": "voldoende"
+                    "weight": "pass"
                 }
             ]
 		}
