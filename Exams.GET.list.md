@@ -12,10 +12,10 @@ Parameters
 
 Parameter 		| Description
 ----------------|------------
-`exam_subject`	| This filters the exams on subject.
-`exam_cohort`	| This filters the exams on cohort.
+`subject`	| This filters the exams on subject.
+`cohort`	| This filters the exams on cohort.
 
-`GET /exams/{exam_subject}/{exam_cohort}/`
+`GET /exams/{subject}/{cohort}/`
 
 #####Query
 

@@ -1,7 +1,7 @@
 Assessments PATCH
 =================
 
-`PATCH /assessments/{assessment_id}`
+`PATCH /assessments/{id}`
 
 parameters
 ---------------
@@ -10,13 +10,13 @@ parameters
 
 Parameter 			| Description
 --------------------|------------
-`{assessment_id}`	| The Id of the assessment.
+`id`	| The Id of the assessment.
 
 #####Field
 
 Parameter 			| Description
 --------------------|------------
-`{observation_id}`	| The Id of the observation that belongs to the assessment.
+`observation_id`	| The Id of the observation that belongs to the assessment.
 
 
 Request

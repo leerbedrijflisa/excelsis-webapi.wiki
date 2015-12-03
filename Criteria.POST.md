@@ -1,7 +1,7 @@
 Criteria POST
 =============
 
-`POST /criteria/{exam_id}`
+`POST /criteria/{id}`
 
 parameters
 ---------------
@@ -10,7 +10,7 @@ parameters
 
 Parameter 			| Description
 --------------------|------------
-`{exam_id}`			| The Id of the exam.
+`{id}`			| The Id of the exam.
 
 Request
 -------
@@ -21,7 +21,7 @@ Field     		| Description								 |???	  |	Allowed values
 `title`   		| The title of the criterion.				 |Required|	text
 `description`   | The description of the criterion.		 	 |Required|	text
 `categoryId`	| The category where the criterion belongs to|Required| number
-`value`   		| The value that the student is assessed on. |Required| Fail, Pass, Excellent
+`weight`   		| The value that the student is assessed on. |Required| `fail`, `pass`, `excellent`
 
 ###Example
 
@@ -31,7 +31,7 @@ Field     		| Description								 |???	  |	Allowed values
    "title": "De student laat zien dat hij zich goed heeft voorbereid",
    "description": "De examen kandidaat leest niet voor.",
    "categoryId": 1,
-   "value": "voldoende"
+   "weight": "pass"
 }
 ```
 
