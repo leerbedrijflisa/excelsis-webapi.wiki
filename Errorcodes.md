@@ -1,14 +1,37 @@
 Error codes
 ===========
 
-Code	| Default message							 														| Added in version
---------|---------------------------------------------------------------------------------------------------|------------------
-`1101`	| The {field} {value} may only contain characters.													| 1.0.0-alpha-3
-`1102`	| The {field} {value} doesn't meet the requirements of {count} digits								| 1.0.0-alpha-3
-`1105`	| The value {value} can only contain `pass`, `excellent` or `fail`.									| 1.0.0-alpha-3
-`1106`  | The status {status} can only contain `draft` or `published`.										| 1.0.0-alpha-3
-`1107`  | The field {field} is not patchable. 																| 1.0.0-alpha-3
-`1108`	| The field {field} is not found.																	| 1.0.0-alpha-3
-`1109`	| The exam with subject {subject}, cohort {cohort}, name {name} and crebo {crebo} already exists.	 | 1.0.0-alpha-3
-`1110`	| The body is empty.																				| 1.0.0-alpha-3
-`1111`	| Field {field} is required.	 																	| 1.0.0-alpha-3
+####11xx
+
+Code	| Default message	| Added in version
+--------|-------------------|------------------
+`1100`	| The body is empty.																				| 1.0.0-alpha-3
+`1101`	| Field {field} is required.	 																	| 1.0.0-alpha-3
+
+
+####12xx
+validation errors
+
+Code	| Default message 	| Added in version
+--------|-------------------|------------------
+`1200`	| The field {field} with {value} can only contain letters.												| 1.0.0-alpha-3
+`1201`	| The field {field} with {value} can only contain letters and spaces.									| 1.0.0-alpha-3
+`1202`	| The field {field} with {value} can only contain numbers.												| 1.0.0-alpha-3
+`1203`	| The field {field} with {value} doesn't meet the requirements of {count} digits.					  | 1.0.0-alpha-3
+`1204`	| The field {field} with value {value} can only contain {string array}.									| 1.0.0-alpha-3
+`1205`  | The field {field} is not patchable. 																	| 1.0.0-alpha-3
+`1206`	| The field {field} with {value} can only contain letters, numbers, spaces and dots.							| 1.0.0-alpha-3
+
+####13xx
+resource errors
+
+Code	| Default message	| Added in version
+--------|-------------------|------------------
+`1300`	| The field {field} with id {value} doesn't exists.													| 1.0.0-alpha-3
+`1301`	| The exam with subject {subject}, cohort {cohort}, name {name} and crebo {crebo} already exists.	  | 1.0.0-alpha-3
+`1302`	| The assessor with username {value} was not found.													| 1.0.0-alpha-3
+`1303`	| The action {value} doesn't exist.																	| 1.0.0-alpha-3
+`1304`	| The field {field} is not found.																	| 1.0.0-alpha-3
+
+
+
