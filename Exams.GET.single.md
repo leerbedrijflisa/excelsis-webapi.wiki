@@ -8,8 +8,8 @@ Parameters
 
 #####Path
 
-Parameter 		| Description
-----------------|------------
+Parameter   | Description
+------------|------------
 `subject`	| The name of the subject of the exam.
 `cohort`	| The year the student taking the exam started there course of the exam.
 `name`		| The name of the exam.
@@ -19,12 +19,13 @@ Response
 --------
 
 Field     							| Description
-------------------------------------|--------------------------------------------
+------------------------------------|-----------------------------------------------------------
 `id`								| The id of the exam.
 `name`								| The name of the exam.
 `cohort`							| The year the student taking the exam started there course.
 `crebo`								| The number of the course the student is part of.
 `subject`							| The name of the subject.
+`status`							| The status of the exam. This can be 'published' or 'draft'.
 `categories`						| A list of categories that belongs to the exam.
 `categories.order`					| The way the categories are ordered.
 `categories.name`					| The name of the category that is shown on the exam.
@@ -44,6 +45,7 @@ Field     							| Description
     "cohort": "2015",
     "crebo": "9998745",
     "subject": "Nederlands",
+    "status": "draft",
     "categories": [
     	{
         	"order": 1,
@@ -66,4 +68,4 @@ Availability
 
 **Version**
 
-1.0.0-Alpha-1 or higher
+1.0.0-Alpha-3 or higher
