@@ -37,6 +37,7 @@ Field     					| Description
 `cohort`					| The year the student taking the exam started there course.
 `crebo`						| The number of the course the student is part of.
 `subject`					| The name of the subject.
+`status`					| The status of the exam. This can be 'published' or 'draft'.
 
 ###Example
 
@@ -47,7 +48,8 @@ Field     					| Description
         "name": "Spreken",
         "cohort": "2015",
         "crebo": "9998745",
-        "subject": "Nederlands"
+        "subject": "Nederlands",
+        "status": "draft"
     }
 ]
 ```
@@ -57,4 +59,4 @@ Availability
 
 **Version**
 
-1.0.0-alpha-1 or higher
+1.0.0-alpha-3 or higher
