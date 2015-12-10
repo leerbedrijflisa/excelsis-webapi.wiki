@@ -23,7 +23,7 @@ Parameter 		| Description	| Value
 ----------------|---------------|-----------
 `assessor`		| This orders the exams on the last 10 made assessments the past year by the assessor | assessor username
 
-`?assessor={assessor_username}`
+`?assessors={assessor}`
 
 
 

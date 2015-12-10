@@ -24,7 +24,9 @@ Request
 
 Action		| Field   								| Allowed values
 ------------|---------------------------------------|---------------
-`Replace`	|`observations/{observation_id}/result` | text
+`Replace`	|`observations/{observation_id}/studentnumber` 	| An eight digit number
+`Replace`	|`observations/{observation_id}/studentname` 	| text
+`Replace`	|`observations/{observation_id}/result` | `seen`, `notseen` or `notrated`
 `Replace`	|`observations/{observation_id}/marks` 	| text
 
 ###Example
@@ -44,4 +46,4 @@ Availability
 
 **Version**
 
-1.0.0-alpha-2 or higher
+1.0.0-alpha-3 or higher

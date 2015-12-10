@@ -10,10 +10,14 @@ Parameters
 
 Parameter 		| Description	| Value 	| Combinable with
 ----------------|---------------|-----------|---------------
-`assessor`		| This filters the assessments which are assessed by the given assessor | assessor username | `studentnumber`
-`studentnumber`	| This filters the assessments which are made for the given student		| student number	| `asssessor`
+`assessors`		| This filters the assessments which are assessed by the given assessor | assessor username | `student`
+| This will find the assessment which are assessed by all the assessors you have given.|`+` operator | `assessors`
+| This will find the assessment which are assessed by atleast one of the assessors you have given.|`,` operator | `assessors`
+`student`	| This filters the assessments which are made for the given student		| student number	| `assessors`
 
-`?assessor={assessor}&studentnumber={studentnumber}`
+`?assessors={assessor}&student={studentnumber}`
+`?assessors={assessor,assessor}&student={studentnumber}`
+`?assessors={assessor+assessor}&student={studentnumber}`
 
 Response
 --------
@@ -61,4 +65,4 @@ Availability
 
 **Version**
 
-1.0.0-alpha-2 or higher
+1.0.0-alpha-3 or higher

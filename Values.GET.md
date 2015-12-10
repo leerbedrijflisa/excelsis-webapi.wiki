@@ -8,7 +8,7 @@ Request
 
 URL		  		| Description
 ----------------|-------------------------------------------------------------------------------
-`/values/marks` | Returns a list of the default marks an assessor can mark an assessment with. 	
+`/values/marks` | Returns a list of the default marks an assessor can mark an assessment with.
 
 
 Availability

@@ -12,7 +12,7 @@ Field     | Description															| ??? 	   | Allowed values
 `cohort`  | The year the students that need to take exam started their course.	| Required | A year between 1900 and 2099
 `name`    | The name of the exam.												| Required | text
 `crebo`   | The unique number assigned to the course the exam belongs to. 		| Optional | A five digit number
-`status`  | If the document is finished or not.									| Required | draft, published
+`status`  | If the document is finished or not.									| Required | `draft` or `published`
 
 ###Example
 
