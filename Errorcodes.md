@@ -7,6 +7,7 @@ Code	| Default message	| Added in version
 --------|-------------------|------------------
 `1100`	| The body is empty.																				| 1.0.0-alpha-3
 `1101`	| Field {field} is required.	 																	| 1.0.0-alpha-3
+`1102`	| Subfield {subfield} is required in the {type} named {field}.	 																	| 1.0.0-alpha-3
 
 
 ####12xx
@@ -22,6 +23,7 @@ Code	| Default message 	| Added in version
 `1205`  | The field {field} is not patchable. 																	| 1.0.0-alpha-3
 `1206`	| The field {field} with {value} can only contain letters, numbers, spaces and dots.							| 1.0.0-alpha-3
 `1207`	| The field {field} with {value} doesn't meet the requirements of {count} digits between the range {min} and {max}.						| 1.0.0-alpha-3
+`1208`	| The field {field} with {value} must be an {type}. | 1.0.0-alpha-3
 
 ####13xx
 resource errors
