@@ -22,12 +22,12 @@ Parameter 			| Description
 Request
 -------
 
-Action		| Field   								| Allowed values
-------------|---------------------------------------|---------------
+Action		| Field   										| Allowed values
+------------|-----------------------------------------------|---------------
 `Replace`	|`observations/{observation_id}/studentnumber` 	| An eight digit number
 `Replace`	|`observations/{observation_id}/studentname` 	| text
-`Replace`	|`observations/{observation_id}/result` | `seen`, `notseen` or `notrated`
-`Replace`	|`observations/{observation_id}/marks` 	| text
+`Replace`	|`observations/{observation_id}/result` 		| `seen`, `notseen` or `notrated`
+`Replace`	|`observations/{observation_id}/marks` 			| An array of text.
 
 ###Example
 
