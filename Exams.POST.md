@@ -12,7 +12,6 @@ Field     | Description															| ??? 	   | Allowed values
 `cohort`  | The year the students that need to take exam started their course.	| Required | A year between 1900 and 2099
 `name`    | The name of the exam.												| Required | text
 `crebo`   | The unique number assigned to the course the exam belongs to. 		| Optional | A five digit number
-`status`  | If the document is finished or not.									| Required | `draft` or `published`
 
 ###Example
 
@@ -21,8 +20,7 @@ Field     | Description															| ??? 	   | Allowed values
   "subject": "Software development",
   "cohort": "2012",
   "name": "Designing an application",
-  "crebo": "99987",
-  "status": "draft"
+  "crebo": "99987"
 }
 ```
 
@@ -31,4 +29,4 @@ Availability
 
 **Version**
 
-1.0.0-alpha-3 or higher
+1.0.0-alpha-4 or higher
