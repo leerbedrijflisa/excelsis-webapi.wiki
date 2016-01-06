@@ -11,8 +11,8 @@ Parameters
 Parameter 		| Description	| Value 	| Combinable with
 ----------------|---------------|-----------|---------------
 `assessors`		| This filters the assessments which are assessed by the given assessor | assessor username | `student`
-| This will find the assessment which are assessed by all the assessors you have given.|`+` operator | `assessors`
-| This will find the assessment which are assessed by atleast one of the assessors you have given.|`,` operator | `assessors`
+`,,`			| This will find the assessment which are assessed by all the assessors you have given.|`+` operator | `assessors`
+`,,`			| This will find the assessment which are assessed by atleast one of the assessors you have given.|`,` operator | `assessors`
 `student`	| This filters the assessments which are made for the given student		| student number	| `assessors`
 
 `?assessors={assessor}&student={studentnumber}`
