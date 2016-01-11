@@ -13,7 +13,7 @@ Field     | Description															| ??? 	   | Allowed values
 `name`    | The name of the exam.												| Required | text
 `crebo`   | The unique number assigned to the course the exam belongs to. 		| Optional | A five digit number
 
-Note: you are not allowed to send the field `status` to the POST.
+Note: a new exam always has the `status` draft. You may not post the `status` to the exam POST.
 
 ###Example
 

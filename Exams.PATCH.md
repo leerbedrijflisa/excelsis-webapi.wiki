@@ -22,20 +22,22 @@ Parameter 			| Description
 Request
 -------
 
-Action		| Field   										| Allowed values
-------------|-----------------------------------------------|---------------
-`Add`		|`categories/{category_id}/criteria` 			| object
-			|`value/order` 									| number
-            |`value/weight` 								|`fail`, `pass` or `excellent`
-            |`value/title` 									| text
-            |`value/description` 							| text
-            |												|
-`Add`		|`categories` 									| object
-			|`value/order` 									| number
-            |`value/name` 									| text
-            |												|
-`replace`	|`status`										| string
-			|`value`										|`draft` or `published`
+Action		| Field   											| Allowed values
+------------|---------------------------------------------------|---------------
+Add`		|`categories/{category_id}/criteria` 				| `value` = `object`
+			|`value/order` 										| `value` = `number`
+            |`value/weight` 									| `value` = `fail`, `pass` or `excellent`
+            |`value/title` 										| `value` = `text`
+            |`value/description` 								| `value` = `text`
+            |													|
+`Add`		|`categories` 										| `value` = `object`
+			|`value/order` 										| `value` = `number`
+            |`value/name` 										| `value` = `text`
+            |													|
+`move`		|`categories/{category_id}/criteria/{criterion_id}` | `target` = `ategories/{category_id}` 
+			|													|
+`replace`	|`status`											| string
+			|`value`											|`draft` or `published`
 
 ###Example
 
