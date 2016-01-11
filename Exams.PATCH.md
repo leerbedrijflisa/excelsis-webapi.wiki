@@ -10,7 +10,7 @@ parameters
 
 Parameter 			| Description
 --------------------|------------
-`id`	| The Id of the exam.
+`id`				| The Id of the exam.
 
 #####Field
 
@@ -22,17 +22,20 @@ Parameter 			| Description
 Request
 -------
 
-Action		| Field   								| Allowed values
-------------|---------------------------------------|---------------
-`Add`		|`categories/{category_id}/criteria` 		| object
-			|`value/order` 	| number
-            |`value/weight` | `fail`, `pass` or `excellent`
-            |`value/title` 	| text
-            |`value/description` 	| text
-            ||
-`Add`		|`categories` 								| object
-			|`value/order` 						| number
-            |`value/name` 							| text
+Action		| Field   										| Allowed values
+------------|-----------------------------------------------|---------------
+`Add`		|`categories/{category_id}/criteria` 			| object
+			|`value/order` 									| number
+            |`value/weight` 								|`fail`, `pass` or `excellent`
+            |`value/title` 									| text
+            |`value/description` 							| text
+            |												|
+`Add`		|`categories` 									| object
+			|`value/order` 									| number
+            |`value/name` 									| text
+            |												|
+`replace`	|`status`										| string
+			|`value`										|`draft` or `published`
 
 ###Example
 
@@ -56,4 +59,4 @@ Availability
 
 **Version**
 
-1.0.0-alpha-3 or higher
+1.0.0-alpha-4 or higher
