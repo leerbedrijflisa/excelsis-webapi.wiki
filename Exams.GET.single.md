@@ -2,6 +2,7 @@ Exams GET single
 ================
 
 `GET /exams/{subject}/{cohort}/{name}/`
+
 For common rules about the URI please check the common section on the home page.
 
 Parameters

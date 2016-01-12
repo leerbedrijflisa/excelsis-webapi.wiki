@@ -2,6 +2,7 @@ Assessments GET single
 ======================
 
 `GET /assessments/{id}`
+
 For common rules about the URI please check the common section on the home page.
 
 Parameters
