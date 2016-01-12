@@ -2,6 +2,7 @@ Exams GET list
 ==============
 
 `GET /exams/`
+For common rules about the URI please check the common section on the home page.
 
 
 

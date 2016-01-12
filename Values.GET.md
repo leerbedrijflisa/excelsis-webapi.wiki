@@ -2,6 +2,7 @@ Values GET
 ==========
 
 Values is collection of static resources.
+For common rules about the URI please check the common section on the home page.
 
 Request
 -------
