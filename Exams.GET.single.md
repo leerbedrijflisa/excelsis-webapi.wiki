@@ -14,6 +14,9 @@ Parameter   | Description
 `cohort`	| The year the student taking the exam started there course of the exam.
 `name`		| The name of the exam.
 
+Note: if the `name` contains spaces in the url you must replace them with dashes `-`.
+Example if you want to request "realiseren van een applicatie" it will look like `/realiseren-van-een-applicatie` not like `/realiseren%20van%20een%20applicatie` or `realiseren van een applicatie`. 
+Preferably use lowercase characters in the url, uppercase characters will not break the application but please do not use them.
 
 Response
 --------
