@@ -12,7 +12,7 @@ parameters
 
 Parameter 			| Description
 --------------------|------------
-`id`	| The Id of the assessment.
+`id`				| The Id of the assessment.
 
 #####Field
 
@@ -50,4 +50,4 @@ Availability
 
 **Version**
 
-1.0.0-alpha-3 or higher
+1.0.0-alpha-4 or higher
