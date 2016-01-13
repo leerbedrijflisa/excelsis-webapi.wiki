@@ -26,10 +26,11 @@ Request
 
 Action		| Field   										| Allowed values
 ------------|-----------------------------------------------|---------------
-`Replace`	|`observations/{observation_id}/studentnumber` 	| An eight digit number
-`Replace`	|`observations/{observation_id}/studentname` 	| Letters or spaces
-`Replace`	|`observations/{observation_id}/result` 		| `seen`, `unseen` or `notrated`
-`Replace`	|`observations/{observation_id}/marks` 			| An array of text.
+`replace`	|`observations/{observation_id}/studentnumber` 	| An eight digit number
+`replace`	|`observations/{observation_id}/studentname` 	| Letters or spaces
+`replace`	|`observations/{observation_id}/result` 		| `seen`, `unseen` or `notrated`
+`replace`	|`observations/{observation_id}/marks` 			| An array of text.
+`remove`	|`observations/{observation_id}/marks`
 
 ###Example
 
