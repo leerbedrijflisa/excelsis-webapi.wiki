@@ -26,20 +26,21 @@ Request
 
 Action		| Field   											| Allowed values
 ------------|---------------------------------------------------|---------------
-Add`		|`categories/{category_id}/criteria` 				| `value` = `object`
-			|`value/order` 										| `value` = `number`
-            |`value/weight` 									| `value` = `fail`, `pass` or `excellent`
-            |`value/title` 										| `value` = `text`
-            |`value/description` 								| `value` = `text`
+`Add`		|`categories/{category_id}/criteria` 				| `value` = `object`
+			|			 										| `value/order` = `number`
+            |													| `value/title` = `all characters`
+            |													| `value/description` = `all characters`
+            |													| `value/weight` = `fail`, `pass` or `excellent`
+            |`categories`										| `value` = object`
+            |													| `value/order` = `number`
+            |													| `value/name` = `all characters`
             |													|
-`Add`		|`categories` 										| `value` = `object`
-			|`value/order` 										| `value` = `number`
-            |`value/name` 										| `value` = `text`
-            |													|
-`move`		|`categories/{category_id}/criteria/{criterion_id}` | `target` = `ategories/{category_id}` 
+`move`		|`categories/{category_id}/criteria/{criterion_id}` | `target` = `categories/{category_id}`
 			|													|
-`replace`	|`status`											| string
-			|`value`											|`draft` or `published`
+`replace`	|`status`											|`draft` or `published`
+			|													|
+`remove`	|`categories`										| `number`
+			|`categories/{category_id}/criteria`				| `number`
 
 ###Example
 
