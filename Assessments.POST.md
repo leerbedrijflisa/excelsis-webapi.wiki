@@ -22,7 +22,7 @@ Request
 Field     			| Description															| ???	   | Allowed values
 --------------------|-----------------------------------------------------------------------|----------|---------------
 `student`			| This contains the data of the student.								| Optional
-`student.name` 		| The name of the student the assessment belongs to.					| Optional | all characters
+`student.name` 		| The name of the student the assessment belongs to.					| Optional | Letters and spaces.
 `student.number` 	| The number of the student where the assessment belongs to.			| Optional | An eight digit number
 `assessed`    		| The date and time when the assessment was taken.						| Required | UTC time
 `assessors`   		| A list of all the assessors that where present during the assessment. | Required | A five digit number
@@ -48,4 +48,4 @@ Availability
 
 **Version**
 
-1.0.0-alpha-2 or higher
+1.0.0-alpha-5 or higher
