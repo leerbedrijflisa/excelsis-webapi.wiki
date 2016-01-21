@@ -3,11 +3,11 @@ Error codes
 
 ####11xx
 
-Code	| Default message	| Added in version
---------|-------------------|------------------
-`1100`	| The body is empty.																				| 1.0.0-alpha-3
-`1101`	| Field {field} is required.	 																	| 1.0.0-alpha-3
-`1102`	| Subfield {subfield} is required in the {type} named {field}.	 																	| 1.0.0-alpha-3
+Code	| Default message												| Added in version
+--------|---------------------------------------------------------------|------------------
+`1100`	| The body is empty.											| 1.0.0-alpha-3
+`1101`	| Field {field} is required.	 								| 1.0.0-alpha-3
+`1102`	| Subfield {subfield} is required in the {type} named {field}.	| 1.0.0-alpha-3
 
 
 ####12xx
