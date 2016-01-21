@@ -21,6 +21,8 @@ Parameter 		| Description	| Value 	| Combinable with
 `?assessors={assessor,assessor}&student={studentnumber}`
 `?assessors={assessor+assessor}&student={studentnumber}`
 
+Note: if you filter on a value where you cannot filter on the filter will be ignored and the result returned will not be filtered.
+
 Response
 --------
 
