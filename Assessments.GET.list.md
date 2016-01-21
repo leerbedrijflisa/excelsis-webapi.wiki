@@ -27,10 +27,10 @@ Response
 Field     				| Description
 ------------------------|---------------------------------------------------------------------
 `id`					| The id of the assessment.
+`assessed` 				| The date and time when the assessment was taken.
 `student`				| This contains the data of the student.
 `student.name`     		| The name of the student where the assessment belongs to.
 `student.number` 		| The number of the student where the assessment belongs to.
-`assessed` 				| The date and time when the assessment was taken.
 `exam`					| This contains the data of the exam the assessment was based on.
 `exam.name`				| The name of the exam.
 `exam.cohort`			| The year the student taking the exam started there course.
@@ -38,6 +38,8 @@ Field     				| Description
 `exam.subject`			| The name of the subject.
 `assessors` 			| A list of all the assessors that where present during the assessment.
 `assessors.userName` 	| The username of the assessor that was present during the assessment.
+`assessors.firstName`	| The firstname of the assessor that was present during the assessment.
+`assessors.lastName`	| The lastname of the assessor that was present during the assessment.
 
 ###Example
 ```JSON
@@ -56,7 +58,9 @@ Field     				| Description
 	},
 	"assessors": [
     	{
-			"userName": "joostronkesagerbeek"
+			"userName": "joostronkesagerbeek",
+            "firstName": "Joost",
+            "lastName": "Ronkes Agerbeek"
 		}
     ]
 }
