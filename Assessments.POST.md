@@ -11,10 +11,10 @@ parameters
 #####Path
 
 Parameter 			| Description
---------------------|------------
-`subject`	| The name of the subject of the exam.
-`cohort`		| The cohort of the exam.
-`name`		| The name of the exam.
+--------------------|--------------------------------------
+`subject`			| The name of the subject of the exam.
+`cohort`			| The cohort of the exam.
+`name`				| The name of the exam.
 
 Request
 -------
