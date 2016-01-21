@@ -37,10 +37,10 @@ Action		| Field   											| Allowed values
             |													|
 `move`		|`categories/{category_id}/criteria/{criterion_id}` | `target` = `categories/{category_id}`
 			|													|
-`replace`	|`status`											|`draft` or `published`
+`replace`	|`status`											| `value` = `draft` or `published`
 			|													|
-`remove`	|`categories`										| `number`
-			|`categories/{category_id}/criteria`				| `number`
+`remove`	|`categories`										| `value` = `number`
+			|`categories/{category_id}/criteria`				| `value` = `number`
 
 ###Example
 
