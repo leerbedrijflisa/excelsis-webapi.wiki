@@ -3,6 +3,8 @@ Exams GET list
 
 `GET /exams/`
 
+Returns all exams.
+
 For common rules about the URI please check the common section on the home page.
 
 Parameters
@@ -12,8 +14,8 @@ Parameters
 
 Parameter 		| Description
 ----------------|------------
-`subject`	| This filters the exams on subject.
-`cohort`	| This filters the exams on cohort.
+`subject`		| This filters the exams on subject.
+`cohort`		| This filters the exams on cohort.
 
 `GET /exams/{subject}/{cohort}/`
 
