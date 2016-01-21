@@ -19,12 +19,28 @@ Note: a new exam always has the `status` draft. You may not post the `status` to
 
 ###Example
 
+Request:
+
 ```JSON
 {
   "subject": "Software development",
   "cohort": "2012",
   "name": "Designing an application",
   "crebo": "99987"
+}
+```
+
+Response:
+
+```JSON
+{
+  "id": 1,
+  "name": "Software development",
+  "cohort": "2012",
+  "crebo": "99987",
+  "subject": "Desingning an application",
+  "status": "draft",
+  "categories": []
 }
 ```
 
