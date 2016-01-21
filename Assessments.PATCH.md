@@ -26,7 +26,7 @@ Request
 
 Action		| Field   										| Allowed values
 ------------|-----------------------------------------------|---------------
-`add`		|`observations/{observation_id}/marks`			|
+`add`		|`observations/{observation_id}/marks`			| Letters
 `replace`	|`observations/{observation_id}/studentnumber` 	| An eight digit number
 `replace`	|`observations/{observation_id}/studentname` 	| Letters or spaces
 `replace`	|`observations/{observation_id}/result` 		| `seen`, `unseen` or `notrated`
