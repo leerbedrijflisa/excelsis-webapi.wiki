@@ -50,50 +50,50 @@ Response:
 
 ```JSON
 {
-  "id": 6,
-  "assessed": "2015-11-29T12:00:00Z",
-  "student": {
-      "name": "Arthur",
-      "number": "99010896"
-  },
-  "exam": {
-      "name": "Spreken",
-      "cohort": "2015",
-      "crebo": "",
-      "subject": "Nederlands"
-  },
-  "assessors": [
-    {
-      "userName": "joostronkesagerbeek",
-      "firstName": "Joost",
-      "lastName": "Ronkes Agerbeek"
+    "id": 6,
+    "assessed": "2015-11-29T12:00:00Z",
+    "student": {
+        "name": "Arthur",
+        "number": "99010896"
     },
-    {
-      "userName": "petersnoek",
-      "firstName": "Peter",
-      "lastName": "Snoek"
-    }
-  ],
-  "categories": [
-    {
-      "id": 1,
-      "order": 1,
-      "name": "categorie 1..............",
-      "observations": [
-        {
-           "id": 76,
-           "result": "",
-           "criterion": {
-               "title": "De kandidaat moet voldoen aan:",
-               "description": "Beschrijving van de vraag",
-               "order": 1,
-               "weight": "excellent"
-           },
-           "marks": []
-        }
-      ]
-    }
-  ]
+    "exam": {
+        "name": "Spreken",
+        "cohort": "2015",
+        "crebo": "",
+        "subject": "Nederlands"
+    },
+    "assessors": [
+      {
+          "userName": "joostronkesagerbeek",
+          "firstName": "Joost",
+          "lastName": "Ronkes Agerbeek"
+      },
+      {
+          "userName": "petersnoek",
+          "firstName": "Peter",
+          "lastName": "Snoek"
+      }
+    ],
+    "categories": [
+      {
+          "id": 1,
+          "order": 1,
+          "name": "categorie 1..............",
+          "observations": [
+            {
+                "id": 76,
+                "result": "",
+                "criterion": {
+                    "title": "De kandidaat moet voldoen aan:",
+                    "description": "Beschrijving van de vraag",
+                    "order": 1,
+                    "weight": "excellent"
+                }
+              "marks": []
+            }
+         ]
+      }
+    ]
 }
 ```
 
