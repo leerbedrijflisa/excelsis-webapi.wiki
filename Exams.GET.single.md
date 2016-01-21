@@ -28,9 +28,11 @@ Field     							| Description
 `subject`							| The name of the subject.
 `status`							| The status of the exam. This can be 'published' or 'draft'.
 `categories`						| A list of categories that belongs to the exam.
+`categories.id`						| The id of the category.
 `categories.order`					| The way the categories are ordered.
 `categories.name`					| The name of the category that is shown on the exam.
 `categories.criteria`				| A list of criteria that belongs to the category.
+`categories.criteria.id`			| The id of the criteria.
 `categories.criteria.order`			| The way the criterion are ordered.
 `categories.criteria.title`			| The title of the criterion.
 `categories.criteria.description`	| The discrtiption of the criterion.
@@ -44,23 +46,23 @@ Field     							| Description
     "id": 1,
     "name": "Spreken",
     "cohort": "2015",
-    "crebo": "9998745",
+    "crebo": "",
     "subject": "Nederlands",
     "status": "draft",
     "categories": [
-    	{
-        	"order": 1,
-            "Name": "Category 1 ...",
-    		"criteria": [
-                {
-                    "order": 1,
-                    "title": "De student laat zien dat hij zich goed heeft									  voorbereid",
-                    "description": "De examen kandidaat leest niet voor.",
-                    "weight": "pass"
-                }
-            ]
-		}
-    ]
+    {
+        "id": 1,
+        "order": 1,
+        "name": "categorie 1..............",
+        "criteria": [
+        {
+            "id": 1,
+            "order": 1,
+            "title": "De kandidaat moet voldoen aan:",
+            "description": "Beschrijving van de vraag",
+            "weight": "excellent"
+        }]
+	}]
 }
 ```
 
