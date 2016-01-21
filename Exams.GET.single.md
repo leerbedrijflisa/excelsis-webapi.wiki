@@ -71,4 +71,4 @@ Availability
 
 **Version**
 
-1.0.0-Alpha-3 or higher
+1.0.0-Alpha-5 or higher
