@@ -88,8 +88,8 @@ Response:
                     "description": "Beschrijving van de vraag",
                     "order": 1,
                     "weight": "excellent"
-                }
-              "marks": []
+                },
+                "marks": []
             }
          ]
       }
