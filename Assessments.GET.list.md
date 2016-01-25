@@ -18,7 +18,9 @@ Parameter 		| Description	| Value 	| Combinable with
 `student`	| This filters the assessments which are made for the given student		| student number	| `assessors`
 
 `?assessors={assessor}&student={studentnumber}`
+
 `?assessors={assessor,assessor}&student={studentnumber}`
+
 `?assessors={assessor+assessor}&student={studentnumber}`
 
 Note: if you filter on a value where you cannot filter on the filter will be ignored and the result returned will not be filtered.
