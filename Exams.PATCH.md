@@ -39,7 +39,7 @@ Action		| Field   											| Allowed values
 			|													|
 `replace`	|`status`											| `value` = `draft` or `published`
 			|													|
-`remove`	|`categories`										| `value` = `number`
+`remove`	|`categories`										| `value` = `number` Note: you can only remove a categorie if it has no children (criteria).
 			|`categories/{category_id}/criteria`				| `value` = `number`
 
 ###Example
@@ -64,4 +64,4 @@ Availability
 
 **Version**
 
-1.0.0-alpha-4 or higher
+1.0.0-alpha-5 or higher
