@@ -23,9 +23,10 @@ Parameter 		| Description
 
 Parameter 		| Description	| Value
 ----------------|---------------|-----------
-`assessor`		| This orders the exams on the last 10 made assessments the past year by the assessor | assessor username
+`assessors`		| This orders the exams on the last 10 made assessments the past year by the assessor | assessor username.
+`status`		| This filters the exams on which status they contain.| `draft`, `published` or `inactive`
 
-`?assessors={assessor}`
+`?assessors={assessor}&status={status}`
 
 
 
@@ -61,4 +62,4 @@ Availability
 
 **Version**
 
-1.0.0-alpha-3 or higher
+1.0.0-alpha-6 or higher
