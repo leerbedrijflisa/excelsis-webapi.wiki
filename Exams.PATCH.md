@@ -37,7 +37,7 @@ Action		| Field   											| Allowed values
             |													|
 `move`		|`categories/{category_id}/criteria/{criterion_id}` | `target` = `categories/{category_id}`
 			|													|
-`replace`	|`status`											| `value` = `draft` or `published`
+`replace`	|`status`											| `value` = `draft`, `inactive` or `published`
 			|													|
 `remove`	|`categories`										| `value` = `number` Note: you can only remove a categorie if it has no children (criteria).
 			|`categories/{category_id}/criteria`				| `value` = `number`
