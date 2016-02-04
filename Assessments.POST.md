@@ -38,7 +38,7 @@ Request:
     	"name": "Arthur",
     	"number": "99010896"
     },
-    "assessed": "2015-11-29T12:00:00ZZ",
+    "assessed": "2015-11-29T12:00:00Z",
     "assessors": [
     	"joostronkesagerbeek",
         "petersnoek"
