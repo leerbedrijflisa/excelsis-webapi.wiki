@@ -19,8 +19,6 @@ Note: a new exam always has the `status` draft. You may not post the `status` to
 
 ###Example
 
-Request:
-
 ```JSON
 {
   "subject": "Software development",
@@ -30,7 +28,20 @@ Request:
 }
 ```
 
-Response:
+Response
+--------
+
+Field     	| Description
+------------|---------------------------------------------------------------------------------------------------
+`id`		| The id of the exam.
+`name`		| The name of the exam.
+`cohort`	| The year when the students the exam is made for started there course.
+`crebo`		| The number of the course the exam is made for.
+`subject`	| The subject of the exam.
+`status`	| The status of the exam. The status will automatically be draft.
+`categories`| A list of the categories an exam has. The categories will be added later and the list is now empty.
+
+###Example
 
 ```JSON
 {
