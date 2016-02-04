@@ -19,6 +19,8 @@ Parameter 			| Description
 Request
 -------
 
+Note: you can only start an assessment when the exam the assessment is copied from has the status published. If the exam does not have the status published the API will return a HTTP 422 with custom code 1213.
+
 Field     			| Description															| ???	   | Allowed values
 --------------------|-----------------------------------------------------------------------|----------|---------------
 `student`			| This contains the data of the student.								| Optional
