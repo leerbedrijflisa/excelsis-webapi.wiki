@@ -32,8 +32,6 @@ Field     			| Description															| ???	   | Allowed values
 
 ###Example
 
-Request:
-
 ```JSON
 {
 	"student": {
@@ -48,7 +46,41 @@ Request:
 }
 ```
 
-Response:
+Request
+-------
+
+Field     										| Description
+------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------
+`id`											| The id of the assessment.
+`assessed`										| The local time from the client when the assessment was started.
+`student`										| An object containing the student data.
+`student.name`									| The name of the student that is assessed.
+`student.number`								| The student number of the student that is assessed.
+`exam`											| An object containing the data of the exam the assessment is started from.
+`exam.name`										| The name of the exam.
+`exam.cohort`									| The year the student taking the exam started there course.
+`exam.crebo`									| The number of the course the student is part of.
+`exam.subject`									| The name of the subject of the assessment.
+`assessors`										| An object containing the assessor(s) taking the exam.
+`assessors.userName`							| The username of the assessor(s) taking the exam.
+`assessors.firstName`							| The firstname of the assessor(s) taking the exam.
+`assessors.lastName`							| The lastname of the assessor(s) taking the exam.
+`categories`									| An object containing the categories of the exam.
+`categories.id`									| The id of the catorie.
+`categories.order`								| The order the categories are in.
+`categories.name`								| The name of the categorie.
+`categories.observations`						| An object containing the observation(s) of the categories.
+`categories.observations.id`					| The id of the observation.
+`categories.observations.result`				| The result of the criterion. This will be empty because the assessor has not filled in results yet.
+`categories.observations.criterion`				| An object containing the criterion data of the observation.
+`categories.observations.criterion.title`		| The title of the criterion.
+`categories.observations.criterion.description`	| The description of the criterion.
+`categories.observations.criterion.order`		| The order the criterion must be represented in.
+`categories.observations.criterion.weight`		| The weight of the criterion. The weight determines how much difference this criterion will make on the result of the assessment.
+`categories.observations.marks`					| The marks made by the assessor to help him remember stuff.
+
+
+###Example
 
 ```JSON
 {
